@@ -5,7 +5,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit)
 ![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
-Pipeline de **Ciência de Dados e Machine Learning** voltado à previsão horária de demanda de passageiros no fluxo pendular do **Ramal Japeri (Nova Iguaçu → Central do Brasil)**, na Região Metropolitana do Rio de Janeiro
+Pipeline de **Ciência de Dados e Machine Learning** voltado à previsão horária de demanda de passageiros no fluxo pendular do **Ramal Japeri (Nova Iguaçu → Central do Brasil)**, na Região Metropolitana do Rio de Janeiro.
 
 ---
 
