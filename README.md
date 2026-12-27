@@ -7,7 +7,7 @@
 
 Pipeline de **Ciência de Dados e Machine Learning** voltado à previsão horária de demanda de passageiros no fluxo pendular do **Ramal Japeri (Nova Iguaçu → Central do Brasil)**, na Região Metropolitana do Rio de Janeiro.
 
---
+---
 
 ## 🎯 Problema de Negócio
 
